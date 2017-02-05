@@ -1,1 +1,3 @@
-Welcome to the SecurityRAT wiki!
+For SecurityRAT documentation, please look at https://securityrat.github.io/. 
+
+
