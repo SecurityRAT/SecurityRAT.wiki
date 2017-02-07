@@ -15,11 +15,18 @@
 * we should support editing of implementation types once the artifact is created
 * creating of sth like portable application
 ** use case: for external partners, we currently use the xlsx export functionality. If we could 
+* Query language for searching in requirements (e.g. give me everything where status column contains "foobar")
+* notifications of requirement changes (e.g. mail address, slack, hipchat, ...)
+
 == Changes in data model:
 * linking of collections to implementation types
 * linking of alternative instances to collections (/implementation types?)
-* Query language for searching in requirements (e.g. give me everything where status column contains "foobar")
-* notifications of requirement changes (e.g. mail address, slack, hipchat, ...)
+* linking of tags to implementation types / collections?
+* linking of collections to collections? (showing of collections if other collections are shown - e.g. 
+** Example: One collection says "Artifact type: Mobile app" and second one "Reachability: External" The second one doesn't make much sense for a mobile app.
+
+
+
 
 == Open Questions:
 * How to better support "inheritance"? 
