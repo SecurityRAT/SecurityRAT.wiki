@@ -1,6 +1,7 @@
 = SecurityRAT version 2 brainstorming
 == Stack:
 * JHipster 4.0: https://github.com/jhipster/generator-jhipster
+* Angular 2 is currently only supported in beta mode in JHipster 4.0
 
 == New feature ideas:
 * GIT integration (storing the .yml file together with code)
