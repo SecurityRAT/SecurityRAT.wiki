@@ -17,6 +17,7 @@
 ** use case: for external partners, we currently use the xlsx export functionality. If we could 
 * Query language for searching in requirements (e.g. give me everything where status column contains "foobar")
 * notifications of requirement changes (e.g. mail address, slack, hipchat, ...)
+* Optional showing of tag values for one tag category (or e.g. indicating by background color)
 
 == Changes in data model:
 * linking of collections to implementation types
