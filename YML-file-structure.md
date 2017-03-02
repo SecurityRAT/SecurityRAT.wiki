@@ -1,3 +1,4 @@
+```
 name: $project.Name
 ticket: $project.ticketUrl (optional and only used if export to jira, not used if export to yaml file)
 projectType:
@@ -35,3 +36,4 @@ requirementCategories:
             value: $statusColumn.value
             valueId: $statusColumn.valueId (optional only if isEnum = true)
             isEnum: $statusColumn.isEnum
+```
