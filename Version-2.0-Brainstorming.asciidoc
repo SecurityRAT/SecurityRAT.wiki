@@ -28,6 +28,8 @@
 * linking of collections to collections? (showing of collections if other collections are shown - e.g. 
 ** Example: One collection says "Artifact type: Mobile app" and second one "Reachability: External" The second one doesn't make much sense for a mobile app.
 
+* generate data model with JHipster UML Studio: https://jhipster.github.io/managing-relationships/
+
 
 
 
