@@ -26,6 +26,7 @@
 * Database Strategy: 
 ** Allow deletion of foreign dependencies (GUI) - 
 ** Delete flags
+* Token authentication to the REST API so that machines can consume it as well
 
 == Changes in data model:
 * linking of collections to implementation types 
