@@ -8,7 +8,7 @@
 /**
 * Requirements are organized in different sets. 
 * These define also the structure of contained requirements. 
-* Selecting a suitable requirement set is the initial step when creating a "case".
+* Selecting a suitable requirement set is the initial step when creating a 'case'.
 */
 entity RequirementSet {
 	name String required,
@@ -18,7 +18,7 @@ entity RequirementSet {
 }
 
 /**
-* The "core" part of a particular requirement. 
+* The 'core' part of a particular requirement. 
 */
 entity Skeleton {
 	name String required,
@@ -30,7 +30,7 @@ entity Skeleton {
 
 /**
 * Describes one group/collection of requirement attributes.
-* E.g. "Criticality" for Low, Medium, High.
+* E.g. 'Criticality' for Low, Medium, High.
 */
 entity AttributeKey {
 	name String required,
@@ -82,8 +82,8 @@ entity SkAtEx {
 
 /**
 * Initial set of possible attribute types.
-* FE_TAG: Enables seleting of requirements while working with a particular "case". 
-* PARAMETER: Serves for filtering of relevant requirements in order to define a "case".
+* FE_TAG: Enables seleting of requirements while working with a particular 'case'. 
+* PARAMETER: Serves for filtering of relevant requirements in order to define a 'case'.
 * CATEGORY: Requirements are organized in categories. 
 */
 enum AttributeType {
