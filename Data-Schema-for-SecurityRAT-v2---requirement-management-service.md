@@ -126,5 +126,5 @@ relationship ManyToOne {
 
 filter *
 paginate * with infinite-scroll
-microservice * with req-mgmt
+microservice * with requirementManagement
 ```
