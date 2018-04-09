@@ -1,7 +1,7 @@
 ```yml
 artifactInfo:
   name: $artifact.name
-  service: # (optional and only use when persisted using service)
+  service: # (optional and only use when file has been persisted using a service)
     url: $service.url # url where the yaml file is saved
     alias: # display name for the url
 settings:
@@ -17,8 +17,8 @@ requirements:
     description: $requirement.description
     categoryId: $attribute.id of $attributeKey.type=CATEGORY # requirement category
     tickets: # (optional and only used if a ticket is linked to the requirement)
-      - url: requirement ticket URL,
-        alias: display name for the url
+      - url: # requirement ticket URL,
+        alias: # display name for the url
     parameters:
       - $attribute.id of $attributeKey.type=PARAMETER # attribute parameter for the requirement
     feTags:
