@@ -391,10 +391,12 @@ definitions:
         type: "integer"
       feTags:
         type: "array"
+        description: "List of attribute id of type FE_TAG linked to a requirement"
         items:
           type: "integer"
       parameters:
         type: "array"
+        description: "List of selected attributes ids of type PARAMETER (That is received included in the query param attributeIds) linked to this requirement"
         items:
           type: "integer"
       categoryId:
