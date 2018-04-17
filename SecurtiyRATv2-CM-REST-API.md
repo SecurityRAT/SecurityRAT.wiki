@@ -1,3 +1,4 @@
+Copy to the [swagger editor](http://editor.swagger.io/) to view/edit the APIs.
 ```yml
 swagger: "2.0"
 info:
