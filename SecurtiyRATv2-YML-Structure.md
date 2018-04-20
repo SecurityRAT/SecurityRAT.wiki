@@ -1,4 +1,5 @@
 ```yml
+fileVersion: # Version number of the tool
 artifactInfo:
   name: $artifact.name
   service: # (optional and only use when file has been persisted using a service)
