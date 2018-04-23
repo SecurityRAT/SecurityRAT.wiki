@@ -1,8 +1,8 @@
 ```yml
-fileVersion: # Version number of the tool
+securityRATVersion: # Version number of the tool
 artifactInfo:
   name: $artifact.name
-  service: # (optional and only use when file has been persisted using a service)
+  persistenceInfo: # (optional and only use when file has been persisted to a remote service)
     url: $service.url # url where the yaml file is saved
     alias: # display name for the url
 settings:
