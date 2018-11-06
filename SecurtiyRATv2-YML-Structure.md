@@ -10,6 +10,7 @@ settings:
   parameters:
     - $attribute.id of $attributeKey.type=PARAMETER
 generatedOn: $date
+lastUpdatedOn: $date
 lastSaved: $date
 requirements:
   - id: $requirement.Id
