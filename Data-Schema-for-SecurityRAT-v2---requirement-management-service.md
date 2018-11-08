@@ -1,3 +1,4 @@
+Copy to [JDL studio](https://start.jhipster.tech/jdl-studio/) to display the database diagram
 ```
 /**
 * Initial DB Schema for the requirement management microservice of SecurityRAT v2
