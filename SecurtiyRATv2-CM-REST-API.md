@@ -2,7 +2,7 @@ Copy to the [swagger editor](http://editor.swagger.io/) to view/edit the APIs.
 ```yml
 swagger: "2.0"
 info:
-  description: "This represent a list of possible API for SecurityRAT version 2 between the components gateway and case management"
+  description: "REST API for communication between the components gateway and case management"
   version: "2.0.0"
   title: "SecurityRAT"
   license:
