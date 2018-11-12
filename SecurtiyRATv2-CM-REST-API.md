@@ -18,24 +18,11 @@ paths:
       summary: "Get active requirement sets."
       description: ""
       operationId: "casemgmt-requirementSets"
-      produces:
-      - "application/json"
-      responses:
-        200:
-          description: "successful operation"
-          schema:
-            type: "array"
-            items: 
-              $ref: "#/definitions/RequirementSet"
-  /requirementSet:
-    get:
-      summary: "Get requirement sets with corresponding ids"
-      description: "Returns {RequirementSets} with the in the id array"
       parameters:
       - name: "ids"
         in: "query"
         description: "A list of requirement set ids"
-        required: true
+        required: false
         type: "array"
         items:
           type: "integer"
@@ -48,42 +35,19 @@ paths:
             type: "array"
             items: 
               $ref: "#/definitions/RequirementSet"
-  /attributeKeys:
+  /parameters:
     get:
-      summary: "Get active attributes keys filtered by requirement set and attribute type"
+      summary: "Get all active Attributes of type 'PARAMETER' filtered by requirementSets"
       parameters:
       - name: "requirementSet"
         in: "query"
         description: "The ID of the requirement set"
         required: true
         type: "integer"
-      - name: "type"
-        in: "query"
-        description: "A list of attribute types"
-        required: false
-        type: "string" 
-        enum:
-        - "FE_TAG"
-        - "PARAMETER"
-        - "CATEGORY"
-      produces:
-      - "application/json"
-      responses:
-        200:
-          description: "successful operation"
-          schema:
-            type: "array"
-            items:
-              $ref: "#/definitions/CMAttributeKeyObject"
-  /attributeKey:
-    get:
-      summary: "Get attribute keys with corresponding ids"
-      description: "Returns {AttributeKeys} with the in the id array"
-      parameters:
       - name: "ids"
         in: "query"
-        description: "A list of attributeKey IDs"
-        required: true
+        description: "A list of parameter IDs"
+        required: false
         type: "array"
         items:
           type: "integer"
@@ -95,44 +59,20 @@ paths:
           schema:
             type: "array"
             items:
-              $ref: "#/definitions/CMAttributeKeyObject"
-  /attributes:
+              $ref: "#/definitions/CMParameterObject"
+  /tags:
     get:
-      summary: "Get attributes filtered by requirement set and attribute type"
-      description: "Returns filtered active {Attribute} in active {AttributeKey}"
+      summary: "Get all active Attributes of type 'FE_TAG' filtered by requirementSets"
       parameters:
       - name: "requirementSet"
         in: "query"
         description: "The ID of the requirement set"
         required: true
         type: "integer"
-      - name: "type"
-        in: "query"
-        description: "A list of attribute types"
-        required: false
-        type: "string" 
-        enum:
-          - "FE_TAG"
-          - "PARAMETER"
-          - "CATEGORY"
-      produces:
-      - "application/json"
-      responses:
-        200:
-          description: "successful operation"
-          schema:
-            type: "array"
-            items: 
-              $ref: "#/definitions/CMAttributeResponseObject"
-  /attribute:
-    get:
-      summary: "Get attributes with corresponding ids"
-      description: "Returns {Attributes} with the id in the query paramete id array"
-      parameters:
       - name: "ids"
         in: "query"
-        description: "A list of attribute IDs"
-        required: true
+        description: "A list of tag IDs"
+        required: false
         type: "array"
         items:
           type: "integer"
@@ -143,11 +83,36 @@ paths:
           description: "successful operation"
           schema:
             type: "array"
-            items: 
-              $ref: "#/definitions/CMAttributeResponseObject"
-  /enhancements:
+            items:
+              $ref: "#/definitions/CMParameterObject"
+  /categories:
     get:
-      summary: "Get a list of extension 'enhancement'."
+      summary: "Get all active Attributes of type 'CATEGORY' filtered by requirementSets"
+      parameters:
+      - name: "requirementSet"
+        in: "query"
+        description: "The ID of the requirement set"
+        required: true
+        type: "integer"
+      - name: "ids"
+        in: "query"
+        description: "A list of cateogory IDs"
+        required: false
+        type: "array"
+        items:
+          type: "integer"
+      produces:
+      - "application/json"
+      responses:
+        200:
+          description: "successful operation"
+          schema:
+            type: "array"
+            items:
+              $ref: "#/definitions/CMParameterObject"
+  /requirementStructure:
+    get:
+      summary: "Get structure of the requirement list overview"
       parameters:
         - name: "requirementSet"
           in: "query"
@@ -160,27 +125,7 @@ paths:
         200:
           description: "successful operation"
           schema:
-            type: "array"
-            items: 
-              $ref: "#/definitions/CMEnhancementResponseObject"
-  /status:
-    get:
-      summary: "Get a list of extensions 'status' with values."
-      parameters:
-        - name: "requirementSet"
-          in: "query"
-          description: "The ID of the requirement set"
-          required: true
-          type: "integer"
-      produces:
-      - "application/json"
-      responses:
-        200:
-          description: "successful operation"
-          schema:
-            type: "array"
-            items: 
-              $ref: "#/definitions/CMStatusResponseObject"
+            $ref: "#/definitions/RequirementStructure"
   /requirements:
     get:
       summary: "Returns a list of requirement skeleton"
@@ -189,7 +134,7 @@ paths:
         in: "query"
         required: true
         type: "integer"
-      - name: "attributeIds"
+      - name: "parameters"
         in: "query"
         required: true
         type: "array"
@@ -205,6 +150,17 @@ paths:
             items: 
               $ref: "#/definitions/CMRequirementResponseObject"
 definitions:
+  RequirementStructure:
+    type: "object"
+    properties:
+      enhancements:
+        type: "array"
+        items:
+          $ref: "#/definitions/CMEnhancementResponseObject"
+      status:
+        type: "array"
+        items:
+          $ref: "#/definitions/CMStatusResponseObject"
   RequirementSet:
     type: "object"
     properties:
@@ -216,53 +172,6 @@ definitions:
         type: "string"
       showOrder:
         type: "integer"
-  Skeleton:
-    type: "object"
-    properties:
-      id:
-        type: "integer"
-      name:
-        type: "string"
-      description:
-        type: "string"
-      showOrder:
-        type: "integer"
-        format: "int32"
-      active:
-        type: "boolean"
-        default: true
-  AttributeType:
-    type: "string"
-    enum:
-    - "FE_TAG"
-    - "PARAMETER"
-    - "CATEGORY"
-  ExtensionSection:
-    type: "string"
-    enum:
-    - "STATUS"
-    - "ENHANCEMENT"
-  ExtensionType:
-    type: "string"
-    enum:
-    - "ENUM"
-    - "FREETEXT"
-  ExtentionKey:
-    type: "object"
-    properties:
-      id:
-        type: "integer"
-      name:
-        type: "string"
-      description:
-        type: "string"
-      section:
-        $ref: "#/definitions/ExtensionSection"
-      type:
-        $ref: "#/definitions/ExtensionType"
-      showOrder:
-        type: "integer"
-        format: "int32"
   Extension:
     type: "object"
     properties:
@@ -283,34 +192,10 @@ definitions:
         type: "string"
       showOrder:
         type: "integer"
-  Attribute:
+  CMParameterObject:
     type: "object"
     properties:
-      id:
-        type: "string"
-      name:
-        type: "string"
-      description:
-        type: "string"
-      showOrder:
-        type: "integer"
-  AttributeKey:
-    type: "object"
-    properties:
-      id:
-        type: "integer"
-      name:
-        type: "string"
-      description:
-        type: "string"
-      type:
-        $ref: "#/definitions/AttributeType"
-      showOrder:
-        type: "integer"
-  CMAttributeKeyObject:
-    type: "object"
-    properties:
-      id:
+      keyId:
         type: "integer"
         description: "Attribute key id"
       name:
@@ -321,13 +206,12 @@ definitions:
         description: "Attribute key description"
       showOrder:
         type: "integer"
+      parameters: 
+        type: "array"
+        items:
+          $ref: "#/definitions/CMAttributeResponseObject"
   CMAttributeResponseObject:
     type: "object"
-    required:
-    - name
-    - id
-    - showOrder
-    - keyId
     properties:
       id:
         type: "integer"
@@ -345,6 +229,11 @@ definitions:
         type: "array"
         items:
           $ref: "#/definitions/CMAttributeResponseObject"
+  ExtensionType:
+    type: "string"
+    enum:
+    - "ENUM"
+    - "FREETEXT"
   CMStatusResponseObject:
     type: "object"
     properties:
@@ -423,9 +312,9 @@ definitions:
           properties:
             keyId: 
               type: "integer"
-            values:
+            selectedValues:
               type: "array"
-              description: "Ids of the extension of the keyId. This is an array in case a FREETEXT status has many content values"
+              description: "Status values ids of STATUS(extension) with id equals 'keyId'. This is an array in case a FREETEXT status has many content values"
               items:
                 type: "integer"
 ```
