@@ -195,7 +195,7 @@ definitions:
   CMParameterObject:
     type: "object"
     properties:
-      keyId:
+      id:
         type: "integer"
         description: "Attribute key id"
       name:
@@ -222,9 +222,6 @@ definitions:
         type: "string"
       showOrder:
         type: "integer"
-      keyId:
-        type: "integer"
-        description: "Attribute key id"
       children:
         type: "array"
         items:
