@@ -206,7 +206,7 @@ definitions:
         description: "Attribute key description"
       showOrder:
         type: "integer"
-      parameters: 
+      values: 
         type: "array"
         items:
           $ref: "#/definitions/CMAttributeResponseObject"
