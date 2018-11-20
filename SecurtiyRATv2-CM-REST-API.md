@@ -42,7 +42,7 @@ paths:
       - name: "requirementSet"
         in: "query"
         description: "The ID of the requirement set"
-        required: true
+        required: false
         type: "integer"
       - name: "ids"
         in: "query"
@@ -69,13 +69,6 @@ paths:
         description: "The ID of the requirement set"
         required: true
         type: "integer"
-      - name: "ids"
-        in: "query"
-        description: "A list of tag IDs"
-        required: false
-        type: "array"
-        items:
-          type: "integer"
       produces:
       - "application/json"
       responses:
@@ -94,13 +87,6 @@ paths:
         description: "The ID of the requirement set"
         required: true
         type: "integer"
-      - name: "ids"
-        in: "query"
-        description: "A list of cateogory IDs"
-        required: false
-        type: "array"
-        items:
-          type: "integer"
       produces:
       - "application/json"
       responses:
