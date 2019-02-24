@@ -12,7 +12,7 @@ settings:
 dates:
   generatedOn: $date
   lastUpdatedOn: $date
-  lastSaved: $date
+  lastSavedOn: $date
 requirements:
   - id: $requirement.Id
     name: $requirement.name
