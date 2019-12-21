@@ -5,10 +5,10 @@ artifactInfo:
   persistenceInfo: # (optional and only use when file has been persisted to a remote service)
     url: $service.url # url where the yaml file is saved
     alias: # display name for the url
-settings:
-  requirementSet: $requirementSet.id # selected requirementSet id
-  parameters:
-    - $attribute.id of $attributeKey.type=PARAMETER
+  settings:
+    requirementSet: $requirementSet.id # selected requirementSet id
+    parameters:
+      - $attribute.id of $attributeKey.type=PARAMETER
 dates:
   generatedOn: $date
   lastUpdatedOn: $date
