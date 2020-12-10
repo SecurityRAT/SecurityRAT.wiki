@@ -3,3 +3,4 @@
 - Excel export modal view not aligned with current version
 - Import Assistent not fully implemented (status bar missing, 500 error for browse requirements)
 - CAS authentication missing
+- Merge version 1.7.13 to current branch
