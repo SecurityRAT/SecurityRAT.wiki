@@ -1,6 +1,8 @@
 - Reveal.js for Trainings and export into slides --> Daniel **(Done)**
 - Excel export error with unicode and dropdowns --> René **(Done)**
 - Excel export modal view not aligned with current version --> René **(Done)**
-- Import Assistent not fully implemented (status bar missing, 500 error for browse requirements) --> Prio2
+- Import Assistent not fully implemented (status bar missing, 500 error for browse requirements) --> Prio2 (**Feature removed**)
 - CAS authentication missing --> Jay **(Done)**
 - Merge version 1.7.13 to current branch --> Jay **(Done)**
+- Dockerfile for version 1.8 --> Jay 
+- Support JIRA import and export with JIRA instance running on on URL path --> Jay
