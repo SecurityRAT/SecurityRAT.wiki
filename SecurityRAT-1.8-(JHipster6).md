@@ -1,6 +1,6 @@
 - Reveal.js for Trainings and export into slides --> Daniel **(Done)**
-- Excel export error with unicode and dropdowns --> René
+- Excel export error with unicode and dropdowns --> René **(Done)**
 - Excel export modal view not aligned with current version --> René **(Done)**
 - Import Assistent not fully implemented (status bar missing, 500 error for browse requirements) --> Prio2
-- CAS authentication missing --> Jay
+- CAS authentication missing --> Jay **(Done)**
 - Merge version 1.7.13 to current branch --> Jay **(Done)**
